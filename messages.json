@@ -1,0 +1,10 @@
+{
+    "en": {
+        "welcome": "Welcome to AnitIncelBot! This bot aims towards helping manage your channel/group by automatically deleting toxic content/spam and adding an advanced ban system.",
+        "hints": {
+            "help": "Use /help to see all available commands.",
+            "ban": "Use /ban <user_id> to ban a user from your group.",
+            "unban": "Use /unban <user_id> to unban a user from your group."
+        }
+    }
+}
