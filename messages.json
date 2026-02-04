@@ -1,10 +1,30 @@
 {
     "en": {
-        "welcome": "Welcome to AnitIncelBot! This bot aims towards helping manage your channel/group by automatically deleting toxic content/spam and adding an advanced ban system.",
-        "hints": {
-            "help": "Use /help to see all available commands.",
-            "ban": "Use /ban <user_id> to ban a user from your group.",
-            "unban": "Use /unban <user_id> to unban a user from your group."
+        "misc": {
+            "welcome": "Welcome to AnitIncelBot! \n\nThis bot aims towards helping manage your channel/group by adding an advanced ban system."
+        },
+        "help": {
+            "cmd_name_unrecognized": "Command not recognized. Use `/help` to see all available commands.",
+            "commands": {
+                "help": "Use `/help` to see all available commands. You can also use `/help <command>` to get detailed information about a specific command.",
+                "ban": "Use `/ban <user_id>` to ban a user from your group.\nYou can also reply to a user's message with `/ban` to ban them.",
+                "unban": "Use `/unban <user_id>` to unban a user from your group.\nYou can also reply to a user's message with `/unban` to unban them."
+            }
+        },
+        "ban": {
+            "success": "User {user} has been successfully banned.",
+            "failure": "Failed to ban the user. Please ensure I have the necessary permissions.",
+            "invalid_usr_ref": "An invalid user reference has been provided. See `/help ban` for the correct syntax.",
+            "usr_not_found" : "Username banning only works if the user has spoken before.\nPlease reply to their message or use user ID.",
+            "admin_check_fail": "You need to be an admin to use this command."
+        },
+        "unban": {
+            "success": "User {user} has been successfully unbanned.",
+            "failure": "Failed to unban the user. Please ensure I have the necessary permissions.",
+            "invalid_usr_ref": "An invalid user reference has been provided. See `/help unban` for the correct syntax.",
+            "usr_not_found" : "Username unbanning only works if the user has spoken before.\nPlease reply to their message or use user ID.",
+            "admin_check_fail": "You need to be an admin to use this command."
         }
+        
     }
 }
