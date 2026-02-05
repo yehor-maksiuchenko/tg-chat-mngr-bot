@@ -3,7 +3,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).parent
 
-with open(BASE_DIR / "messages.json", "r", encoding="utf-8") as f:
+with open(BASE_DIR / "data/messages.json", "r", encoding="utf-8") as f:
     MESSAGES = json.load(f)
 
 def get_message(key: str, lang: str = "en") -> str:
@@ -14,8 +14,7 @@ def get_message(key: str, lang: str = "en") -> str:
     for part in parts:
         data = data.get(part)
         if data is None:
-            safe_text = escape_markdown(f"[Missing key: {key}]", version=2)
-            return safe_text
+            return f"[Missing key: {key}]"
         
     return data
 

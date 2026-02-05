@@ -18,6 +18,7 @@ logging.basicConfig(
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await context.bot.send_message(chat_id=update.effective_chat.id, text=get_message("misc.welcome"))
+    await context.bot.send_message(chat_id=update.effective_chat.id, text=get_message("help.commands.help"))
 
 async def ban(update: Update, context: ContextTypes.DEFAULT_TYPE):
     chat_id = update.effective_chat.id
